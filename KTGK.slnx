@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QLTH_BUS/QLTH_BUS.csproj" Id="fb1a44a5-b14f-4701-b948-fecf057215cb" />
+  <Project Path="QLTH_DAL/QLTH_DAL.csproj" Id="7d90ae5e-515c-4603-8c8f-9b652a1cd60b" />
+  <Project Path="QLTH_GUI/QLTH_GUI.csproj" Id="39f4b97d-c534-48c9-a673-de36ed0a347c" />
+</Solution>
